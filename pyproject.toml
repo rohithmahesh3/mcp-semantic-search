@@ -4,13 +4,13 @@ build-backend = "hatchling.build"
 
 [project]
 name = "mcp-semantic-search"
-version = "0.1.0"
+version = "0.1.2"
 description = "MCP server for semantic code search"
 readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
 authors = [
-    { name = "Rohith Mahesh", email = "rohith@tequerist.com" }
+    { name = "Rohith Mahesh", email = "rohithmahesh3@gmail.com" }
 ]
 keywords = ["mcp", "semantic-search", "code-search", "embeddings", "qdrant"]
 classifiers = [
@@ -33,9 +33,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/rohithmahesh/mcp-semantic-search"
-Repository = "https://github.com/rohithmahesh/mcp-semantic-search"
-Issues = "https://github.com/rohithmahesh/mcp-semantic-search/issues"
+Homepage = "https://github.com/rohithmahesh3/mcp-semantic-search"
+Repository = "https://github.com/rohithmahesh3/mcp-semantic-search"
+Issues = "https://github.com/rohithmahesh3/mcp-semantic-search/issues"
 
 [project.scripts]
 mcp-semantic-search = "mcp_semantic_search.server:main"

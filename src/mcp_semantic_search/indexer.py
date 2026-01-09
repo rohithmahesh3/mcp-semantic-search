@@ -114,9 +114,9 @@ class ChunkConfig:
     - CHUNK_MIN_LINES: Minimum lines for valid chunk (default: 5)
     """
 
-    max_lines: int = int(os.getenv("CHUNK_MAX_LINES", "50"))
-    overlap_lines: int = int(os.getenv("CHUNK_OVERLAP_LINES", "10"))
-    min_lines: int = int(os.getenv("CHUNK_MIN_LINES", "5"))
+    max_lines: int = int(os.getenv("CHUNK_MAX_LINES") or "50")
+    overlap_lines: int = int(os.getenv("CHUNK_OVERLAP_LINES") or "10")
+    min_lines: int = int(os.getenv("CHUNK_MIN_LINES") or "5")
 
 
 def chunk_python_code(content: str, file_path: str) -> List[tuple[str, int, int]]:
